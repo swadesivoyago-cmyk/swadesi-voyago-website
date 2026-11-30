@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swadesivoyago-cmyk.github.io/swadesi-voyago-website/sitemap.xml
